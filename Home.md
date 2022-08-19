@@ -3,6 +3,11 @@ Welcome to Puissance 4 de:
 * Thomas Blervaque
 
 
+# Diagramme UML
+
+![image](https://user-images.githubusercontent.com/64147824/185551299-37d8bb88-78aa-4e58-a6a8-a3e65de254a6.png)
+
+
 # Demandes fonctionelles
 
 * Le client pourra choisir le nombre de joueur jusque maximum 4 joueurs.
