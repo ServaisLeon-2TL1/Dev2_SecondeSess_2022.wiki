@@ -10,3 +10,8 @@ Welcome to Puissance 4 de:
 * Les joueurs peuvent choisir leurs pierres (max 1 comme longeur).
 * Le client pourra choisir le nombre de lignes et de colonnes.
 * Le client pourra choisir la puissance.
+
+# Tests Unitaires
+
+* Nos tests unitaire testent la victoire des joueurs dans le cas d'une puissance vertical, horizontal, et en diagonal avec les propriétés normal du puissance 4.
+* Nos tests testent aussi la victoire et non victoire des joueurs avec des règles modifiées.
